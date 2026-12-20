@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+streamlit>=1.40
+plotly>=5.0
+matplotlib
+seaborn
+tabulate
